@@ -1,5 +1,6 @@
 Folks are welcome to contribute for the project.
 
+![](https://drive.google.com/open?id=1M9mYyQUALcq-HFlKoxnYKvDfJ-y3DJzY)
 How to use:
 
       DialogDatePicker(activity, object : DialogDatePicker.OnDatePickerValueSet {
