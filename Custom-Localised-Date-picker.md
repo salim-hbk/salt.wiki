@@ -6,7 +6,7 @@ How to use:
             override fun onDateSet(year: Int, month: Int, day: Int) {
                 val thisYear = year
                 val thisMonth = month + 1
-                val todat = day
+                val today = day
 
             }
 
