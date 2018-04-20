@@ -1,6 +1,6 @@
 Folks are welcome to contribute for the project.
 
-![](https://drive.google.com/open?id=1M9mYyQUALcq-HFlKoxnYKvDfJ-y3DJzY)
+![date picker](https://github.com/salim-hbk/salt/blob/master/Screenshot_2018-04-20-10-28-44.png)
 How to use:
 
   DialogDatePicker(this, getString(R.string.day), getString(R.string.year),
